@@ -2,7 +2,7 @@
 
 A batch data pipeline that ingests e-commerce data in four formats, validates it, enriches it with time and customer features, and produces business reports per merchant and per customer cohort.
 
-Author: Christian Mugeni Kanza. Data Engineering project, Master's in AI & Data Science, Dakar Institute of Technology (2026).
+Author: Christian Mugeni Kanza. Data Engineering project (2026).
 
 ## What the pipeline does
 
@@ -30,7 +30,7 @@ Scala 2.12 · Apache Spark 3.5 (Spark SQL, DataFrame/Dataset API) · sbt 1.9 · 
 
 ## Data
 
-The input data comes from the course and is **not included** in this repository. To run the pipeline, place these files in `src/main/resources/data/`:
+The input data was provided with the exercise and is **not included** in this repository. To run the pipeline, place these files in `src/main/resources/data/`:
 
 | File | Format | Main fields |
 |---|---|---|
