@@ -110,7 +110,7 @@ class DataTransformation(spark: SparkSession) {
 
     // 4. Tranche d'age
     val withAgeBracket = withUserStats.withColumn("age_bracket",
-      when($"age" < 25, "Jeune")
+      when($"age" <= 25, "Jeune")
         .when($"age".between(26, 44), "Adulte")
         .when($"age".between(45, 64), "Age Moyen")
         .otherwise("Senior")
